@@ -64,3 +64,17 @@ button:hover {
   margin-top: 10px;
   font-size: 14px;
 }
+.forgot-password {
+  margin-top: 10px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.forgot-password a {
+  color: #4a90e2;
+  text-decoration: none;
+}
+
+.forgot-password a:hover {
+  text-decoration: underline;
+}

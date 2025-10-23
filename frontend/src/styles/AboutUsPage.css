@@ -1,0 +1,37 @@
+.about-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    background-color: #eef2f7;
+    padding: 20px;
+  }
+  
+  .about-box {
+    background: white;
+    padding: 70px;        /* increased padding */
+    width: 800px;          /* increased width */
+    border-radius: 12px;   /* slightly larger radius */
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.15); /* stronger shadow */
+    text-align: center;
+  }
+  
+  .about-box h1 {
+    margin-bottom: 25px;
+    color: #333;
+    font-size: 42px;       /* bigger font */
+  }
+  
+  .subtitle {
+    color: #777;
+    font-size: 28px;       /* bigger font */
+    margin-bottom: 25px;
+  }
+  
+  .about-box p {
+    font-size: 18px;       /* bigger text */
+    color: #555;
+    margin-bottom: 20px;
+    line-height: 1.8;      /* more spacing */
+  }
+  

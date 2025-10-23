@@ -8,6 +8,7 @@ const Navbar = () => {
       <div>
         <Link to="/" style={styles.link}>Home</Link>
         <Link to="/profile" style={styles.link}>Profile</Link>
+        <Link to="/about-us" style={styles.link}>About Us</Link>
         <Link to="/logout" style={styles.link}>Logout</Link>
       </div>
     </nav>

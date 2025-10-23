@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { Link } from "react-router-dom"; // <-- import Link for navigation
 import Footer from "../../components/Footer";
 import Navbar from "../../components/Navbar";
 
@@ -62,6 +63,9 @@ const LoginPage = () => {
             <button type="submit">Login</button>
           </form>
           {error && <p className="error">{error}</p>}
+          <p className="forgot-password">
+            <Link to="/forgot-password">Forgot Password?</Link>
+          </p>
         </div>
       </div>
       <Footer />
