@@ -1,0 +1,74 @@
+
+.welcome-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #eef2f7; 
+  }
+  
+ 
+  .welcome-box {
+    background: white;
+    padding: 70px;          
+    width: 600px;          
+    border-radius: 15px;    
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.15); 
+    text-align: center;
+  }
+  
+  /* Heading, larger font */
+  .welcome-box h1 {
+    margin-bottom: 15px;
+    color: #333;
+    font-size: 36px;       
+    font-weight: 600;
+  }
+  
+  /* Subtitle, slightly larger */
+  .subtitle {
+    color: #555;
+    font-size: 25px;       
+    margin-bottom: 30px;
+  }
+  
+  /* Button group */
+  .btn-group {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;             /* more spacing */
+  }
+  
+  /* Buttons styling similar to login button, slightly larger */
+  .btn-group button {
+    flex: 1;
+    background-color: #4a90e2;
+    color: white;
+    padding: 35px;          
+    border: none;
+    border-radius: 10px;     
+    font-size: 35px;        
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .btn-group button:hover {
+    background-color: #357abd;
+  }
+  
+  /* Responsive adjustments for smaller screens */
+  @media (max-width: 480px) {
+    .welcome-box {
+      width: 90%;
+      padding: 40px 20px;
+    }
+  
+    .btn-group {
+      flex-direction: column;
+    }
+  
+    .btn-group button {
+      width: 100%;
+    }
+  }
+  
